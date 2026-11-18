@@ -31,12 +31,14 @@ stroke(0,255,0);
 strokeWeight(8);
 line(225,600,210,485);
 line(132,560,210,485);
-ellipse(240,485,60,40);
+ellipse(240,485,50,25);
 noStroke();
 fill(255, 0, 0);
 circle(225, 600, 100);
 circle(132, 575, 100);
-
+fill(255,100,100);
+circle(200,585,25);
+circle(100,560,25);
 
   //custom magnet
 
